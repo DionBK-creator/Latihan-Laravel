@@ -1,0 +1,21 @@
+INFORMASI REPOSITORI
+
+Nama Project: To Do LIST
+
+Framework: Laravel 13
+
+Bahasa Pemrograman:
+- PHP
+- HTML
+- CSS
+- JavaScript
+
+Database: MySQL
+
+Nama Datbase: db_todo_laravel
+
+Repositori Github:
+https://github.com/DionBK-creator/Latihan-Laravel.git
+
+Deskripsi:
+Website untuk mencatatjumlah tugas agar mempermudah pendataan tugas dengan database MySQL
